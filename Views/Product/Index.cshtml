@@ -1,0 +1,14 @@
+﻿@model IEnumerable<Lesson12.Models.Product>
+
+@{
+    ViewData["Title"] = "Список товарів";
+}
+
+<h1 class="text-2xl font-bold mb-4">Товари</h1>
+
+<div class="grid grid-cols-3 gap-6">
+    @foreach (var product in Model)
+    {
+        @await Html.PartialAsync("_ProductCard", product)
+    }
+</div>

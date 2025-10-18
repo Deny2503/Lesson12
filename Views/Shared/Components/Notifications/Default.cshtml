@@ -1,0 +1,10 @@
+﻿@model IEnumerable<string>
+@if (Model.Any())
+{
+    <div>
+        @foreach (var n in Model)
+        {
+            <p>🔔 @n</p>
+        }
+    </div>
+}

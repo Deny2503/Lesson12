@@ -1,0 +1,7 @@
+﻿@model IEnumerable<Post>
+<ul>
+    @foreach (var post in Model)
+    {
+        <li><strong>@post.Title</strong> — @post.Content</li>
+    }
+</ul>

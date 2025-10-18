@@ -1,0 +1,11 @@
+﻿@{
+    string role = ViewBag.Role ?? "User";
+}
+<nav>
+    <a asp-controller="Home" asp-action="Index">Головна</a>
+    <a asp-controller="Home" asp-action="EditUser">Користувач</a>
+    @if (role == "Admin")
+    {
+        <a href="#">Адмін панель</a>
+    }
+</nav>

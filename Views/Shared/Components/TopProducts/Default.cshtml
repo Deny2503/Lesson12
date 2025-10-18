@@ -1,0 +1,10 @@
+﻿@model IEnumerable<Product>
+<div>
+    @foreach (var product in Model)
+    {
+        <div>
+            <h4>@product.Name</h4>
+            <p>@product.Price ₴</p>
+        </div>
+    }
+</div>
